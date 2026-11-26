@@ -1,5 +1,10 @@
 # ICOR for Life - Cockpit
 
+> **Retired (26 November 2026).** Cockpit is no longer developed or shipped. From
+> ICOR for Life 3.0 on, ICOR for Life is a pure Obsidian vault, or, used without
+> Obsidian, a plain folder you share with your AI. This repository stays here,
+> archived and read-only, for reference. Version 2.0.1 is the last release.
+
 A local, read-only window onto your ICOR for Life folder: your knowledge and the
 tasks in your Planner, on one screen in your browser. Connect a second folder (or
 the same one) and it also shows your AI team: the agents, what they learned, their
